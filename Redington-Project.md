@@ -31,7 +31,7 @@
 
 <h3>1. Clone the repository</h3>
 <pre><code>git clone https://github.com/paolinellih/Redington.git
-cd Redington/API/CalculatorAPI</code></pre>
+cd API/CalculatorAPI</code></pre>
 
 <h3>2. Restore dependencies</h3>
 <p>Run the following command to restore the necessary NuGet packages for the backend:</p>
