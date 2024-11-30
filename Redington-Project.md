@@ -46,7 +46,7 @@ cd API/CalculatorAPI</code></pre>
 <pre><code>dotnet dev-certs https --trust</code></pre>
 
 <h3>5. Set the Environment Variable for ASPNETCORE_URLS</h3>
-<p>For Windows (in PowerShell or Command Prompt), run:</p>
+<p>For Windows (in PowerShell), run:</p>
 <pre><code>$env:ASPNETCORE_URLS="https://localhost:44300;http://localhost:5000"</code></pre>
 
 <p>For Linux/macOS (in Terminal), run:</p>
