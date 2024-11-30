@@ -78,7 +78,7 @@ cd Redington/API/CalculatorAPI</code></pre>
 
 <h3>4. Set the API URL</h3>
 <p>Ensure that the frontend is correctly pointing to the backend API. Open the <code>.env</code> file in the <code>CalculatorAPP</code> directory and ensure the API URL is set to:</p>
-<pre><code>VITE_API_URL=http://localhost:44300</code></pre>
+<pre><code>VITE_CALCULATOR_API_URL=http://localhost:44300</code></pre>
 <p>This should match the URL of the running backend API.</p>
 
 <h2>Testing the Backend API</h2>
