@@ -18,7 +18,7 @@
     └── CalculatorAPP/          # React.js frontend with Vite
 </code></pre>
 
-<h2>Prerequisites</h2>
+<h2>Requirements</h2>
 <p>Before running the projects, make sure you have the following installed:</p>
 <ul>
   <li><strong>.NET 8 SDK</strong> (for the backend API) - You can download it from: <a href="https://dotnet.microsoft.com/download" target="_blank">https://dotnet.microsoft.com/download</a></li>
