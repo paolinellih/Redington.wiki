@@ -74,7 +74,7 @@ cd API/CalculatorAPI</code></pre>
 <pre><code>npm run dev</code></pre>
 <p>Or with Yarn:</p>
 <pre><code>yarn dev</code></pre>
-<p>This will start the frontend app, typically running at <strong>http://localhost:3000</strong>.</p>
+<p>This will start the frontend app, typically running at <strong>http://localhost:3000</strong> or <strong>http://localhost:5173</strong>.</p>
 
 <h3>4. Set the API URL</h3>
 <p>Ensure that the frontend is correctly pointing to the backend API. Open the <code>.env</code> file in the <code>CalculatorAPP</code> directory and ensure the API URL is set to:</p>
