@@ -55,7 +55,7 @@ cd API/CalculatorAPI</code></pre>
 <h3>6. Run the API</h3>
 <p>To start the backend API, run:</p>
 <pre><code>dotnet run</code></pre>
-<p>This will start the API locally. By default, it should be running at <strong>http://localhost:44300</strong>.</p>
+<p>This will start the API locally. By default, it should be running at <strong>https://localhost:44300</strong>.</p>
 
 <h2>Running the Frontend (CalculatorAPP)</h2>
 <p>The front-end project is a React app built with Vite. Here’s how to run it.</p>
@@ -78,7 +78,7 @@ cd API/CalculatorAPI</code></pre>
 
 <h3>4. Set the API URL</h3>
 <p>Ensure that the frontend is correctly pointing to the backend API. Open the <code>.env</code> file in the <code>CalculatorAPP</code> directory and ensure the API URL is set to:</p>
-<pre><code>VITE_CALCULATOR_API_URL=http://localhost:44300</code></pre>
+<pre><code>VITE_CALCULATOR_API_URL=https://localhost:44300</code></pre>
 <p>This should match the URL of the running backend API.</p>
 
 <h2>Testing the Backend API</h2>
