@@ -1,4 +1,22 @@
-<h1>Running the Project with Docker and Docker Compose</h1>
+<h1>Redington Project</h1>
+
+<p>This repository contains two main projects:</p>
+<ul>
+  <li><strong>API/CalculatorAPI</strong> - A backend API built with .NET 8 (including Business, Data, and UnitTest layers)</li>
+  <li><strong>APP/CalculatorAPP</strong> - A frontend application built with React.js using Vite.</li>
+</ul>
+
+<h2>Project Structure</h2>
+<p>The repository is organized as follows:</p>
+<pre><code>Redington/
+├── API/
+│   ├── CalculatorAPI/          # .NET 8 API Project
+│   ├── CalculatorAPI.Business/ # Business logic layer
+│   ├── CalculatorAPI.Data/     # Data access layer
+│   └── CalculatorAPI.UnitTest/ # Unit tests
+└── APP/
+    └── CalculatorAPP/          # React.js frontend with Vite
+</code></pre>
 
 <p>This guide will walk you through the steps needed to clone the repository, set up the environment, and run both the API and React frontend using Docker and Docker Compose.</p>
 
@@ -8,6 +26,8 @@
   <li><strong>Docker Desktop</strong> (with Docker Compose enabled).</li>
   <li><strong>Git</strong> (to clone the repository).</li>
 </ul>
+
+<h1>Running the Project with Docker and Docker Compose</h1>
 
 <h2>1. Clone the Repository</h2>
 <p>Start by cloning the repository to your local machine using Git:</p>
